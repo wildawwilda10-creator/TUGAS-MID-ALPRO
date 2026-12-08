@@ -1,5 +1,5 @@
-# NIM  : 22615075
-# Nama : Syahrul Ramadhan
+# NIM  : 22615083
+# Nama : Wilda
 # Soal 5 - Arsip Peserta Praktikum
 
 NAMA_FILE = "peserta_praktikum.txt"
