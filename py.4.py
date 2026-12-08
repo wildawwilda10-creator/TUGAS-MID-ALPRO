@@ -1,5 +1,5 @@
-# NIM  : 22615075
-# Nama : Syahrul Ramadhan
+# NIM  : 22615083
+# Nama : Wilda
 # Soal 4 - Antrean Konsultasi Mahasiswa
 
 def kelola_antrean(antrean, nama_baru, nama_prioritas):
