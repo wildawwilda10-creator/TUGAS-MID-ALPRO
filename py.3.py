@@ -1,5 +1,5 @@
-# NIM  : 22615075
-# Nama : Syahrul Ramadhan
+# NIM  : 22615083
+# Nama : Wilda
 # Soal 3 - Rekap Nilai Praktikum
 
 def rekap(data):
